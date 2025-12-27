@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235286701776",
+    "project_id": "akillikampus-11e88",
+    "storage_bucket": "akillikampus-11e88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235286701776:android:0f4662a7d93db93e9320d5",
+        "android_client_info": {
+          "package_name": "com.example.akillikampus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfdR0O736IIo2CgP_4EnGwS2ObtrgmNWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
